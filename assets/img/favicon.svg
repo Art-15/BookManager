@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="BookManager">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366f1"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#g)"/>
+  <path d="M17 17.5c0-1.4 1.1-2.5 2.5-2.5h10.2c2.1 0 3.8.9 5.3 2.6 1.5-1.7 3.2-2.6 5.3-2.6h4.2c1.4 0 2.5 1.1 2.5 2.5v26c0 1.4-1.1 2.5-2.5 2.5h-4.7c-2.1 0-3.6.7-4.8 2.1-.6.7-1.6.7-2.2 0-1.2-1.4-2.7-2.1-4.8-2.1H19.5c-1.4 0-2.5-1.1-2.5-2.5v-26Z" fill="#fff" opacity=".96"/>
+  <path d="M32 20v25" stroke="#6366f1" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M22 24h6M22 29h6M36 24h6M36 29h6" stroke="#6366f1" stroke-width="2" stroke-linecap="round" opacity=".55"/>
+</svg>
